@@ -283,7 +283,24 @@ The output is being displayed.
 
 
 
-### 
+### References:
+
+
+
+
+
+
+
+
+
+
+https://developer.android.com/reference/android/location/Location
+
+https://developer.android.com/guide/topics/media/camera
+
+https://developer.android.com/guide/topics/media/mediarecorder
+
+https://developer.android.com/training/data-storage/files#java
 
 
 
